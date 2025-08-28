@@ -1,0 +1,27 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "email": "test@example.com",
+            "password": "123456",
+            "name": "John Doe"
+        }
+    ],
+    "tasks": [
+        {
+            "id": 1,
+            "title": "Finish React Native project",
+            "description": "Complete assessment features and polish UI",
+            "category": "Work",
+            "priority": "High",
+            "completed": false,
+            "image": null,
+            "createdAt": 1700000000000
+        }
+    ],
+    "categories": [
+        "Work",
+        "Personal",
+        "Shopping"
+    ]
+}
